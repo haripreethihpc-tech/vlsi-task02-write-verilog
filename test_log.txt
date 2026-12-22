@@ -1,0 +1,4 @@
+Reference model vs practice-data.csv: 16 rows, 0 mismatches []
+T01 | Normal input (reset=0,enable=1,a=1,b=1) | expected=1 | observed=1 | PASS
+T02 | Missing input (input_b = x, others normal) | expected=x | observed=x | PASS
+T03 | Constraint violation (input_a=2, must be 0 or 1) | expected=rejected | observed=rejected | PASS
